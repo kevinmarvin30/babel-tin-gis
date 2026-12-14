@@ -1,1 +1,0 @@
-import{ct as e}from"./index-Dhf_bz2n.js";var t={name:`cloud-download`,size:24,node:[[`path`,{d:`M12 21v-8`,key:`1ytod3`}],[`path`,{d:`M5 16.748A7 7 0 1 1 15.71 9h1.79a4.5 4.5 0 0 1 1.5 8.742`,key:`1ilems`}],[`path`,{d:`m9 18 3 3 3-3`,key:`1ne217`}]],aliases:[`download-cloud`]};t.node;var n=e(t);export{n as t};
