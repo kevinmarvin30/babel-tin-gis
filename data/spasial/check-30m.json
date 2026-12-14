@@ -1,0 +1,72 @@
+[
+ {
+  "name": "Bangka",
+  "land_ha": 301755,
+  "mining_ha": 2925,
+  "loss_ha": 157082,
+  "loss_on_mining_ha": 873,
+  "loss_500_ha": 3163,
+  "loss_1000_ha": 3329,
+  "loss_2000_ha": 7335
+ },
+ {
+  "name": "Bangka Barat",
+  "land_ha": 288846,
+  "mining_ha": 1835,
+  "loss_ha": 155363,
+  "loss_on_mining_ha": 795,
+  "loss_500_ha": 4066,
+  "loss_1000_ha": 3672,
+  "loss_2000_ha": 7635
+ },
+ {
+  "name": "Bangka Selatan",
+  "land_ha": 370754,
+  "mining_ha": 2347,
+  "loss_ha": 191552,
+  "loss_on_mining_ha": 817,
+  "loss_500_ha": 3164,
+  "loss_1000_ha": 3710,
+  "loss_2000_ha": 7977
+ },
+ {
+  "name": "Bangka Tengah",
+  "land_ha": 212637,
+  "mining_ha": 6561,
+  "loss_ha": 111873,
+  "loss_on_mining_ha": 1701,
+  "loss_500_ha": 4383,
+  "loss_1000_ha": 5615,
+  "loss_2000_ha": 13024
+ },
+ {
+  "name": "Belitung",
+  "land_ha": 230940,
+  "mining_ha": 23057,
+  "loss_ha": 96138,
+  "loss_on_mining_ha": 11258,
+  "loss_500_ha": 8843,
+  "loss_1000_ha": 8760,
+  "loss_2000_ha": 15175
+ },
+ {
+  "name": "Belitung Timur",
+  "land_ha": 255066,
+  "mining_ha": 35416,
+  "loss_ha": 95436,
+  "loss_on_mining_ha": 9298,
+  "loss_500_ha": 9032,
+  "loss_1000_ha": 8601,
+  "loss_2000_ha": 13122
+ },
+ {
+  "name": "Kota Pangkal Pinang",
+  "land_ha": 10452,
+  "mining_ha": 0,
+  "loss_ha": 2795,
+  "loss_on_mining_ha": 0,
+  "loss_500_ha": 0,
+  "loss_1000_ha": 0,
+  "loss_2000_ha": 0
+ }
+]

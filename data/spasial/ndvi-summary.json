@@ -1,0 +1,30 @@
+{
+ "2019": {
+  "cells": 1358296,
+  "valid": 1240310,
+  "water": 8503,
+  "tooFewDates": 109483,
+  "validPercent": 91.3,
+  "datesPerCell": 4.3,
+  "mean": 0.7361,
+  "median": 0.804,
+  "scenes": 89,
+  "from": "2019-05-03",
+  "to": "2019-10-27",
+  "bytes": 3463836
+ },
+ "2025": {
+  "cells": 1358296,
+  "valid": 1163377,
+  "water": 8884,
+  "tooFewDates": 186035,
+  "validPercent": 85.6,
+  "datesPerCell": 4,
+  "mean": 0.7416,
+  "median": 0.798,
+  "scenes": 90,
+  "from": "2025-05-01",
+  "to": "2025-09-25",
+  "bytes": 3329032
+ }
+}
